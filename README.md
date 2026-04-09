@@ -36,7 +36,7 @@ A full-stack MERN application for creating and managing events with automatic em
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/afrizalmuh/event-notif_system.git
 cd event-notif_system
 ```
 
